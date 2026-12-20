@@ -1,6 +1,7 @@
-//your JS code here. If required.
 function allMethods() {
-  //write your code here
+    return Object.getOwnPropertyNames(Math)
+        .filter(method => typeof Math[method] === "function")
+        .join(", ");
 }
 
-alert(allMethods());
+console.log(allMethods());
